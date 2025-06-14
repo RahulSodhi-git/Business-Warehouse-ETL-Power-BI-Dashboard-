@@ -1,0 +1,75 @@
+customer_id,customer_name,customer_type,channel,region
+2014105,customer 1,Deutsches Restaurant,Out-of-Home (n.org.),Bayern
+2017455,customer 2,Braugasthaus,Out-of-Home (n.org.),Bayern
+2018849,customer 3,Kneipe / Gaststätte,Out-of-Home (n.org.),Bayern
+2019397,customer 4,Braugasthaus,Out-of-Home (n.org.),Bayern
+2002641,customer 5,Hotel 3*,Out-of-Home (n.org.),Berlin
+2003584,customer 6,Tagescafé/Bäckerei,Out-of-Home (n.org.),Berlin
+2019040,customer 7,Jugend- und Wohnheim,Out-of-Home (n.org.),Niedersachsen
+2000286,customer 8,Hotel 4*,Out-of-Home (n.org.),Mecklenburg-Vorpommern
+2001316,customer 9,Bar/Lounge,Out-of-Home (n.org.),Schleswig-Holstein
+2001319,customer 10,Trend- und Szenegast,Out-of-Home (n.org.),Schleswig-Holstein
+2001322,customer 11,Deutsches Restaurant,Out-of-Home (n.org.),Schleswig-Holstein
+2001324,customer 12,Kneipe / Gaststätte,Out-of-Home (n.org.),Schleswig-Holstein
+2001325,customer 13,Veganes / Vegetarisc,Out-of-Home (n.org.),Schleswig-Holstein
+2001332,customer 14,Deutsches Restaurant,Out-of-Home (n.org.),Schleswig-Holstein
+2001367,customer 15,Deutsches Restaurant,Out-of-Home (n.org.),Schleswig-Holstein
+2001384,customer 16,Hotel 4*,Out-of-Home (n.org.),Schleswig-Holstein
+2001615,customer 17,Griechisches Restaur,Out-of-Home (n.org.),Schleswig-Holstein
+2002362,customer 18,Firmenkantine,Out-of-Home (n.org.),Schleswig-Holstein
+2002387,customer 19,Tagescafé/Bäckerei,Out-of-Home (n.org.),Schleswig-Holstein
+2002468,customer 20,Hotel 4*,Out-of-Home (n.org.),Schleswig-Holstein
+2003229,customer 21,Europäisches Restaur,Out-of-Home (n.org.),Schleswig-Holstein
+2003850,customer 22,Hotel 5*,Out-of-Home (n.org.),Schleswig-Holstein
+2004341,customer 23,Alten- und Pflegehei,Out-of-Home (n.org.),Schleswig-Holstein
+2004378,customer 24,Alten- und Pflegehei,Out-of-Home (n.org.),Schleswig-Holstein
+2004414,customer 25,Kneipe / Gaststätte,Out-of-Home (n.org.),Schleswig-Holstein
+2004456,customer 26,Deutsches Restaurant,Out-of-Home (n.org.),Schleswig-Holstein
+2005484,customer 27,Deutsches Restaurant,Out-of-Home (n.org.),Schleswig-Holstein
+2006595,customer 28,Italienisches Restau,Out-of-Home (n.org.),Schleswig-Holstein
+2003766,customer 29,Café-Bar / Bistro,Out-of-Home (n.org.),Berlin
+2003768,customer 30,Asia & Pazifik-Resta,Out-of-Home (n.org.),Berlin
+2003780,customer 31,Braugasthaus,Out-of-Home (n.org.),Berlin
+2003783,customer 32,Spanisches / Portugi,Out-of-Home (n.org.),Berlin
+2003844,customer 33,Deutsches Restaurant,Out-of-Home (n.org.),Brandenburg
+2003910,customer 34,Asia & Pazifik-Resta,Out-of-Home (n.org.),Brandenburg
+2003936,customer 35,Diskothek / Club,Out-of-Home (n.org.),Berlin
+2003976,customer 36,Schiff,Out-of-Home (n.org.),Berlin
+2004168,customer 37,Food Truck / Street,Out-of-Home (n.org.),Berlin
+2004565,customer 38,speisenorientierte T,Out-of-Home (n.org.),Berlin
+2004859,customer 39,Firma / Büro,Out-of-Home (n.org.),Berlin
+2005623,customer 40,Deutsches Restaurant,Out-of-Home (n.org.),Berlin
+2005755,customer 41,Kino,org.Systemgastro.,Berlin
+2005940,customer 42,Firma / Büro,Out-of-Home (n.org.),Berlin
+2006966,customer 43,Italienisches Restau,Out-of-Home (n.org.),Berlin
+2007069,customer 44,Deutsches Restaurant,org.Systemgastro.,Berlin
+2007455,customer 45,Trend- und Szenegast,Out-of-Home (n.org.),Berlin
+2007647,customer 46,Europäisches Restaur,Out-of-Home (n.org.),Berlin
+2007662,customer 47,Italienisches Restau,Out-of-Home (n.org.),Berlin
+2004822,customer 48,Café-Bar / Bistro,Out-of-Home (n.org.),Hessen
+2004823,customer 49,Asia & Pazifik-Resta,Out-of-Home (n.org.),Hessen
+2004849,customer 50,Kneipe / Gaststätte,Out-of-Home (n.org.),Hessen
+2005781,customer 51,Italienisches Restau,Out-of-Home (n.org.),Hessen
+2005816,customer 52,Bier- und Wirtsgarte,Out-of-Home (n.org.),Rheinland-Pfalz
+2012604,customer 53,Deutsches Restaurant,Out-of-Home (n.org.),Mecklenburg-Vorpommern
+2012680,customer 54,Schiff,Out-of-Home (n.org.),Mecklenburg-Vorpommern
+2013245,customer 55,Balkan Restaurant,Out-of-Home (n.org.),Mecklenburg-Vorpommern
+2013301,customer 56,Café-Bar / Bistro,Out-of-Home (n.org.),Mecklenburg-Vorpommern
+2014394,customer 57,Café-Bar / Bistro,Out-of-Home (n.org.),Mecklenburg-Vorpommern
+2014998,customer 58,Firmenkantine,Out-of-Home (n.org.),Nicht zugeordnet
+2015030,customer 59,Deutsches Restaurant,Out-of-Home (n.org.),Mecklenburg-Vorpommern
+2015838,customer 60,Hotel 4*,Out-of-Home (n.org.),Mecklenburg-Vorpommern
+2016568,customer 61,Freizeit- und Vergnü,Out-of-Home (n.org.),Mecklenburg-Vorpommern
+2016620,customer 62,Beachclub,Out-of-Home (n.org.),Mecklenburg-Vorpommern
+2017355,customer 63,Italienisches Restau,Out-of-Home (n.org.),Mecklenburg-Vorpommern
+2020422,customer 64,gehobene Gastronomie,Out-of-Home (n.org.),Nicht zugeordnet
+2021403,customer 65,Volksfest,Out-of-Home (n.org.),Mecklenburg-Vorpommern
+2021582,customer 66,Bar/Lounge,Out-of-Home (n.org.),Mecklenburg-Vorpommern
+2001718,customer 67,Griechisches Restaur,Out-of-Home (n.org.),Nordrhein-Westfalen
+2001726,customer 68,Asia & Pazifik-Resta,Out-of-Home (n.org.),Nordrhein-Westfalen
+2001790,customer 69,Mexikanisches Restau,Out-of-Home (n.org.),Nordrhein-Westfalen
+2002294,customer 70,Hotel 3*,Out-of-Home (n.org.),Nordrhein-Westfalen
+2002681,customer 71,Deutsches Restaurant,Out-of-Home (n.org.),Nordrhein-Westfalen
+2002685,customer 72,Italienisches Restau,Out-of-Home (n.org.),Nordrhein-Westfalen
+2003253,customer 73,SB Restaurant/Delive,Out-of-Home (n.org.),Nordrhein-Westfalen
+2004844,customer 74,Deutsches Restaurant,Out-of-Home (n.org.),Nordrhein-Westfalen
