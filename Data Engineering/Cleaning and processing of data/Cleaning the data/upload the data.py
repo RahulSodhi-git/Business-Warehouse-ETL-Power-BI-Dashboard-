@@ -1,12 +1,13 @@
+import os
 import pandas as pd
 from sqlalchemy import create_engine
 
-# Database connection info
-user = 'postgres'
-password = '2000'
-host = 'localhost'
-port = '5432'
-database = 'business_dashboard_db'
+# Database connection info — read from environment (never hard-code credentials)
+user     = os.environ.get('PGUSER', 'postgres')
+password = os.environ.get('PGPASSWORD', '')
+host     = os.environ.get('PGHOST', 'localhost')
+port     = os.environ.get('PGPORT', '5432')
+database = os.environ.get('PGDATABASE', 'business_dashboard_db')
 
 # Create SQLAlchemy engine
 engine = create_engine(f'postgresql+psycopg2://{user}:{password}@{host}:{port}/{database}')
