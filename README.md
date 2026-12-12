@@ -1,4 +1,10 @@
+<p align="center"><img src="assets/animated-pipeline.svg" alt="Animated business warehouse ETL pipeline" width="100%"></p>
+
 # Business Warehouse ETL & Power BI Dashboard
+
+<p align="center"><strong>From raw transactions to decision-ready Power BI insights.</strong></p>
+
+<p align="center"><img alt="Python" src="https://img.shields.io/badge/Python-ETL-3776AB?logo=python&logoColor=white"> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-warehouse-4169E1?logo=postgresql&logoColor=white"> <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-dashboard-F2C811?logo=powerbi&logoColor=black"></p>
 
 An end-to-end **data-warehouse ETL pipeline** for a beverage-sales business case:
 raw transactional CSVs are **cleaned and reshaped in Python**, loaded into a
